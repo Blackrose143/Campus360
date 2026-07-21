@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <!-- Objects & Fields -->
+    <types>
+        <members>Technician__c</members>
+        <members>Network_Device__c</members>
+        <members>Wi_Fi_Credential__c</members>
+        <members>Network_Issue__c</members>
+        <name>CustomObject</name>
+    </types>
+
+    <!-- Flows -->
+    <types>
+        <members>issue_mail</members>
+        <members>Technician_Status_Flow</members>
+        <members>Update_Network_Device_Status</members>
+        <members>Update_WiFi_Status</members>
+        <name>Flow</name>
+    </types>
+
+    <!-- Apex -->
+    <types>
+        <members>TechnicianController</members>
+        <members>NetworkDeviceHandler</members>
+        <members>NetworkCommandCenterController</members>
+        <members>EmailValidator</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>NetworkDeviceTrigger</members>
+        <members>WiFiCredentialTrigger</members>
+        <name>ApexTrigger</name>
+    </types>
+
+    <!-- Applications -->
+    <types>
+        <members>CCF</members>
+        <name>CustomApplication</name>
+    </types>
+
+      <!-- Report Folders -->
+   <types>
+    <members>PublicReports/Technicians_D1</members>
+    <members>PublicReports/User_by_category</members>
+    <members>PublicReports/Copy_of_New_Network_Issues_Report_Report</members>
+    <name>Report</name>
+</types>
+
+     <!-- Dashboard Folders -->
+    <types>
+        <members>PublicFolder</members>
+        <members>NetworkDevice</members>
+        <members>CompanyDashboards</members>
+        <name>DashboardFolder</name>
+    </types>
+
+    <!-- Dashboards -->
+    <types>
+        <members>PublicFolder/*</members>
+        <members>NetworkDevice/*</members>
+        <members>CompanyDashboards/*</members>
+        <name>Dashboard</name>
+    </types>
+  
+    <version>67.0</version>
+
+</Package>

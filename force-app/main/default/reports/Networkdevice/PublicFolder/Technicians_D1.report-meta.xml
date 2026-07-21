@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Report xmlns="http://soap.sforce.com/2006/04/metadata">
+    <columns>
+        <field>CUST_NAME</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Email__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Status__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Joining_Date__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Phone_Number__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Departmment__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.Gender__c</field>
+    </columns>
+    <columns>
+        <field>Technician__c.technician_id__c</field>
+    </columns>
+    <format>Tabular</format>
+    <name>Technicians D1</name>
+    <params>
+        <name>co</name>
+        <value>1</value>
+    </params>
+    <reportType>CustomEntity$Technician__c</reportType>
+    <scope>organization</scope>
+    <showDetails>true</showDetails>
+    <showGrandTotal>true</showGrandTotal>
+    <showSubTotals>true</showSubTotals>
+    <timeFrameFilter>
+        <dateColumn>Technician__c.Joining_Date__c</dateColumn>
+        <interval>INTERVAL_CUSTOM</interval>
+    </timeFrameFilter>
+</Report>
